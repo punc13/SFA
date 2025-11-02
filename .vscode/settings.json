@@ -1,0 +1,9 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "kotlin.compiler.jvm.target": "17",
+    "files.exclude": {
+        "**/.gradle": true,
+        "**/build": true,
+        "**/.git": true
+    }
+}
