@@ -5,5 +5,9 @@
         "**/.gradle": true,
         "**/build": true,
         "**/.git": true
+    },
+    "java.compile.nullAnalysis.mode": "automatic",
+    "code-runner.executorMap": {
+        "kotlin": "cd $workspaceRoot/backend && ./gradlew bootRun"
     }
 }

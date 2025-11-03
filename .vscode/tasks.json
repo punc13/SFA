@@ -1,0 +1,116 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "🔧 Build for Debug",
+            "type": "shell",
+            "command": "cd backend && ./gradlew clean bootJar",
+            "group": "build"
+        },
+        {
+            "label": "🐛 Debug Preparation", 
+            "type": "shell",
+            "command": "cd backend && ./gradlew classes",
+            "group": "build"
+        },
+        {
+            "label": "📊 Check Dependencies",
+            "type": "shell", 
+            "command": "cd backend && ./gradlew dependencies",
+            "group": "test"
+        },
+
+        // 👇 ДОБАВЬТЕ ЭТИ ЗАДАЧИ:
+
+        // 🚀 ЗАПУСК
+        {
+            "label": "🚀 Run Spring Boot",
+            "type": "shell",
+            "command": "cd backend && ./gradlew bootRun",
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true
+            }
+        },
+
+        // 🧪 ТЕСТИРОВАНИЕ
+        {
+            "label": "🧪 Run All Tests",
+            "type": "shell",
+            "command": "cd backend && ./gradlew test",
+            "group": "test"
+        },
+        {
+            "label": "🔍 Run Tests with Report",
+            "type": "shell",
+            "command": "cd backend && ./gradlew test --info",
+            "group": "test"
+        },
+
+        // 🧹 ОЧИСТКА
+        {
+            "label": "🧹 Clean Project",
+            "type": "shell",
+            "command": "cd backend && ./gradlew clean",
+            "group": "build"
+        },
+        {
+            "label": "💥 Deep Clean",
+            "type": "shell",
+            "command": "cd backend && ./gradlew clean && rm -rf build .gradle",
+            "group": "build"
+        },
+
+        // 📦 ЗАВИСИМОСТИ
+        {
+            "label": "🔄 Refresh Dependencies",
+            "type": "shell",
+            "command": "cd backend && ./gradlew build --refresh-dependencies",
+            "group": "build"
+        },
+        {
+            "label": "🔎 Hibernate Dependencies",
+            "type": "shell",
+            "command": "cd backend && ./gradlew dependencyInsight --dependency hibernate",
+            "group": "test"
+        },
+
+        // 🐛 ОТЛАДКА
+        {
+            "label": "📋 Project Structure",
+            "type": "shell",
+            "command": "cd backend && ./gradlew projects",
+            "group": "test"
+        },
+        {
+            "label": "⚡ Gradle Version",
+            "type": "shell",
+            "command": "cd backend && ./gradlew --version",
+            "group": "test"
+        },
+
+        // 🗃️ БАЗА ДАННЫХ
+        {
+            "label": "🗃️ Open H2 Console",
+            "type": "shell",
+            "command": "open http://localhost:8080/h2-console",
+            "group": "test"
+        },
+
+        // 📊 АНАЛИТИКА
+        {
+            "label": "📈 Build Scan",
+            "type": "shell",
+            "command": "cd backend && ./gradlew build --scan",
+            "group": "test"
+        },
+        {
+            "label": "📊 Dependency Tree",
+            "type": "shell",
+            "command": "cd backend && ./gradlew dependencies --configuration runtimeClasspath",
+            "group": "test"
+        }
+    ]
+}
