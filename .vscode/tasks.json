@@ -1,26 +1,6 @@
 {
     "version": "2.0.0",
     "tasks": [
-        {
-            "label": "🔧 Build for Debug",
-            "type": "shell",
-            "command": "cd backend && ./gradlew clean bootJar",
-            "group": "build"
-        },
-        {
-            "label": "🐛 Debug Preparation", 
-            "type": "shell",
-            "command": "cd backend && ./gradlew classes",
-            "group": "build"
-        },
-        {
-            "label": "📊 Check Dependencies",
-            "type": "shell", 
-            "command": "cd backend && ./gradlew dependencies",
-            "group": "test"
-        },
-
-        // 👇 ДОБАВЬТЕ ЭТИ ЗАДАЧИ:
 
         // 🚀 ЗАПУСК
         {
@@ -76,6 +56,12 @@
             "command": "cd backend && ./gradlew dependencyInsight --dependency hibernate",
             "group": "test"
         },
+        {
+            "label": "📊 Check Dependencies",
+            "type": "shell", 
+            "command": "cd backend && ./gradlew dependencies",
+            "group": "test"
+        },
 
         // 🐛 ОТЛАДКА
         {
@@ -89,6 +75,18 @@
             "type": "shell",
             "command": "cd backend && ./gradlew --version",
             "group": "test"
+        },
+        {
+            "label": "🔧 Build for Debug",
+            "type": "shell",
+            "command": "cd backend && ./gradlew clean bootJar",
+            "group": "build"
+        },
+        {
+            "label": "🐛 Debug Preparation", 
+            "type": "shell",
+            "command": "cd backend && ./gradlew classes",
+            "group": "build"
         },
 
         // 🗃️ БАЗА ДАННЫХ
