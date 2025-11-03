@@ -27,13 +27,17 @@ sourceSets {
 dependencies {
     implementation("org.springframework.boot:spring-boot-starter-validation")
     implementation("org.springframework.boot:spring-boot-starter-web")
-    implementation("org.springframework.boot:spring-boot-starter-data-jpa")
+        implementation("org.springframework.boot:spring-boot-starter-data-jpa") {
+        exclude(group = "org.hibernate", module = "hibernate-core")
+        exclude(group = "org.hibernate", module = "hibernate-entitymanager")
+        exclude(group = "org.hibernate.common", module = "hibernate-commons-annotations")
+    }
     implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
     implementation("org.jetbrains.kotlin:kotlin-reflect")
     implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.0")
-
-    runtimeOnly("com.h2database:h2")
+    implementation("org.hibernate.orm:hibernate-core:6.6.33.Final")
+    implementation("com.h2database:h2") 
 
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
