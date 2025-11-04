@@ -37,7 +37,9 @@ dependencies {
     implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.0")
     implementation("org.hibernate.orm:hibernate-core:6.6.33.Final")
-    implementation("com.h2database:h2") 
+    implementation("com.h2database:h2")
+
+    implementation("io.github.oshai:kotlin-logging-jvm:5.1.0")
 
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")

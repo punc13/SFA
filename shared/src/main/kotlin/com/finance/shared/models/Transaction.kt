@@ -1,6 +1,7 @@
 package com.finance.shared.models
 
 import kotlinx.serialization.Serializable
+import com.finance.backend.enums.TransactionType
 
 @Serializable
 data class Transaction(
@@ -11,5 +12,6 @@ data class Transaction(
     val merchant: String,
     val date: String,
     val sourceText: String,
-    val userId: Long
+    val userId: Long,
+    val transactionType: TransactionType
 )
