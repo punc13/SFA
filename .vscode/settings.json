@@ -9,5 +9,22 @@
     "java.compile.nullAnalysis.mode": "automatic",
     "code-runner.executorMap": {
         "kotlin": "cd $workspaceRoot/backend && ./gradlew bootRun"
+    },
+    
+    "kotlin.codeCompletion.autoAddImports": true,
+    "kotlin.linting.ktlint.enabled": true,
+    "kotlin.linting.ktlint.autoFix": true,
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": true,
+        "source.fixAll.ktlint": true
+    },
+    "editor.quickSuggestions": {
+        "other": true,
+        "comments": false,
+        "strings": false
+    },
+    "[kotlin]": {
+        "editor.defaultFormatter": "fwcd.kotlin"
     }
 }
